@@ -7,7 +7,7 @@
 | **SPONSOR** | IOE |
 | **LEAD** | [Chris](/people/712020:90dbd2d2-9715-47ca-8ecf-57f14e30e9bd) |
 | **STAKEHOLDERS** | TBC |
-| **CORE TEAM** | [Leonard] - Delivery  [Rupert] - Community/Coms [Michael] - Performance  [Martin] - Testing   [Jessica] - Release   [Paul] - Architecture   [Ramsay] - Formal Methods   [Roger](acting) - Product Management |
+| **CORE TEAM** | [Leonard] - Delivery  [Rupert] - Community/Comms [Michael] - Performance  [Martin] - Testing   [Jessica] - Release   [Paul] - Architecture   [Ramsay] - Formal Methods   [Roger] - Product |
 | **EXPECTED START DATE (Current Scope)** | Q2 2025 |
 | **EXPECTED COMPLETION DATE (Quarter is enough)** | Q4 2025 |
 |  |  |
