@@ -11,3 +11,5 @@ Acropolis Home (wiki)
 [[AI usage]]
 
 [[Deliverables (outcomes) Planning]]
+
+[[Software Team]]
