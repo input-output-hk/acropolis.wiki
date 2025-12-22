@@ -5,7 +5,7 @@
 | **GENERAL PROJECT INFORMATION** |  |
 | **NAME** | Acropolis |
 | **SPONSOR** | IOE |
-| **LEAD** | [Chris Tilt](/people/712020:90dbd2d2-9715-47ca-8ecf-57f14e30e9bd) |
+| **LEAD** | [Chris](/people/712020:90dbd2d2-9715-47ca-8ecf-57f14e30e9bd) |
 | **STAKEHOLDERS** | TBC |
 | **CORE TEAM** | [Leonard](/people/619c1cd1ebce47006705c92f) - Delivery  [Rupert](/people/712020:124919b6-3d55-4f8f-95e4-1652b381c8c4) - Community/Coms [Michael](/people/6244a496fd5e45007043d262) - Performance  [Martin](/people/5efb66ec25cebd0bb6b9ece1) - Testing   [Jessica](/people/712020:bf4aef80-9b3c-4818-bbf1-3ddf5c2c5211) - Release   [Paul](/people/712020:960506d1-b7af-42be-9cfe-2c9989222da1) - Architecture   [Ramsay](/people/712020:de792281-51d7-43f2-9549-c4ad23ba66e8) - Formal Methods   [Roger](/people/712020:93524433-cf03-4316-bbef-6d0659ee7bf4) (acting) - Product Management |
 | **EXPECTED START DATE (Current Scope)** | Q2 2025 |
