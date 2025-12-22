@@ -1,4 +1,4 @@
-Welcome to the acropolis wiki!
+Acropolis Home (wiki)
 
 [[Project Charter]]
 
