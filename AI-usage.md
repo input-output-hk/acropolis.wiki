@@ -6,9 +6,13 @@ The acropolis developers went through a process of documenting their existing AI
 
 [Acropolis Team AI Commitment](https://docs.google.com/document/d/1RhHF-iA1lT_8bfIhqxGy44w0-42_uDSzo9oNIzygf0o/edit?tab=t.0)
 
-## What's being used **now**
+## What's not being used **now**
 
-Currently, the team is not required to use AI to generate code. It's on an individual basis. The feeling is that current tools are still not sufficient to write good code, though we continue to monitor the state of tooling and will increase usage as the capabilities improve. Spec-driven AI is not used yet, though there has been some successful experimentation with spec-kit.
+Currently, the team is not required to use AI to generate code. It's on an individual basis. The feeling is that current tools are still not sufficient to write good code, though we continue to monitor the state of tooling and will increase usage as the capabilities improve.
+
+Spec-driven AI is not used yet, though there has been some successful experimentation with [spec-kit](https://github.com/github/spec-kit).
+
+We desired to use some AI in the PR review process, but we haven't set that up yet. We requested CodeRabbit from IT, which wasn't installed but we've not heard back (requested in October 2025). We'll continue to investigate, probably using similar tools as the Lace project.
 
 ## What's being considered (to be approved by the team)
 
