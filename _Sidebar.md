@@ -4,7 +4,7 @@
 
 [[Intersect]]
 
-[[Communications]]
+[[Communication]]
 
 [[Product Definition]]
 
