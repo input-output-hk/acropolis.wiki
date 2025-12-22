@@ -1,18 +1,233 @@
-# 1. RELAY NODE
+# What Does It Mean to Be a Relay Node?
 
-## What is a Relay Node?
+A **relay node** is a Cardano node whose sole purpose is to **participate in the peer-to-peer diffusion layer**—receiving blocks and transactions from other nodes and forwarding them onward—**without holding keys, producing blocks, or exposing sensitive APIs**.
 
-A **relay node** is a public-facing Cardano network node whose primary purpose is to **rapidly distribute blocks and transactions** across the peer-to-peer network. Unlike a block-producing node, a relay node:
+It is an **infrastructure role**, not a consensus role.
 
-- Holds **no private keys**
-- Performs **no block forging**
-- Exposes **no sensitive APIs**
-
-Its sole responsibility is network diffusion and protection of the consensus layer.
-
-Relay nodes act as a **buffer layer** between the open internet and secured block producers, enabling high availability and fast propagation without increasing attack surface.
+In practical terms, a relay node acts as a **network-facing buffer** that protects block-producing nodes while ensuring fast, reliable propagation of blockchain data across the Cardano network.
 
 ---
+
+## 1. Core Definition
+
+A **relay node**:
+
+- Connects to many peers in the Cardano P2P network
+- Receives and forwards blocks
+- Receives and forwards transactions (mempool diffusion)
+- Performs basic validation needed for safe forwarding
+- **Does not** produce blocks
+- **Does not** hold VRF, KES, stake, or payment keys
+- **Does not** participate in governance or voting
+- Is safe to expose to the public internet
+- Is disposable and easily replaceable
+
+A relay node is best thought of as a **specialized network router for blockchain data**.
+
+---
+
+## 2. What a Relay Node Does
+
+### 2.1 Block Diffusion
+
+Relay nodes:
+
+- Receive newly produced blocks from peers
+- Verify basic structural validity
+- Forward blocks rapidly to other peers
+- Reduce global block propagation time
+
+Fast block diffusion reduces stale blocks and temporary forks.
+
+---
+
+### 2.2 Transaction Diffusion
+
+Relay nodes:
+
+- Accept transactions into their mempool
+- Forward transactions to peers
+- Help ensure transactions reach block producers quickly
+
+They do not decide which transactions get included in blocks.
+
+---
+
+### 2.3 Peer Connectivity and Network Health
+
+Relay nodes:
+
+- Maintain many peer connections
+- Handle churn, reconnects, and latency variation
+- Balance inbound and outbound traffic
+- Provide redundant propagation paths
+
+They are a critical part of the **network resilience layer**.
+
+---
+
+## 3. What a Relay Node Does Not Do
+
+A relay node does **not**:
+
+- Forge blocks
+- Participate in leader election
+- Sign blocks or certificates
+- Hold any private keys
+- Serve ledger query APIs
+- Control stake, delegation, or governance actions
+
+---
+
+## 4. Role in a Stake Pool Topology
+
+# Relay Nodes in Cardano
+
+## Overview
+
+A **relay node** is a Cardano node whose sole responsibility is to participate in the **peer-to-peer diffusion layer** of the network. It receives blocks and transactions from peers and forwards them onward as efficiently and reliably as possible. Relay nodes are **public-facing**, **keyless**, and explicitly designed to be safe to expose to the internet.
+
+A relay node is an **infrastructure component**, not a consensus authority. Its purpose is to provide fast, resilient network connectivity while protecting consensus-critical components from direct exposure.
+
+---
+
+## What a Relay Node Is
+
+A relay node:
+
+- Participates in block and transaction diffusion
+- Maintains many inbound and outbound peer connections
+- Receives and forwards blocks
+- Receives and forwards transactions via a mempool
+- Performs basic structural and protocol-level validation required for safe forwarding
+- Is public-facing and internet-accessible
+- Holds **no private keys**
+- Is stateless, disposable, and easy to replace
+
+---
+
+## What a Relay Node Is Not
+
+A relay node does **not**:
+
+- Produce blocks
+- Participate in leader election
+- Hold VRF, KES, stake, or payment keys
+- Sign blocks or certificates
+- Participate in governance or voting
+- Serve ledger query APIs for wallets or explorers
+- Act as a source of ledger authority
+
+These responsibilities belong to block-producing nodes and data nodes.
+
+---
+
+## Benefits of Relay Nodes
+
+Relay nodes provide critical benefits to both stake pool operators and the Cardano network:
+
+- **Security isolation**  
+  Block-producing nodes remain protected from direct internet exposure.
+
+- **Fast block propagation**  
+  High peer connectivity reduces propagation latency and stale blocks.
+
+- **Network resilience**  
+  Multiple relays create redundant paths for blocks and transactions.
+
+- **Operational simplicity**  
+  Relay nodes are keyless, disposable, and easy to scale or redeploy.
+
+- **Protocol health**  
+  Reliable diffusion supports Ouroboros timing assumptions and overall network liveness.
+
+Relay nodes collectively form the **backbone of Cardano’s P2P networking layer**.
+
+---
+
+## Technical Specification
+
+### Functional Responsibilities
+
+**Block Diffusion**
+- Receive newly produced blocks from peers
+- Perform basic validation for protocol correctness
+- Forward blocks rapidly to other peers
+- Minimize global propagation latency
+
+**Transaction Diffusion**
+- Accept transactions into a local mempool
+- Relay transactions to peers
+- Ensure transactions are available to block-producing nodes
+
+**Peer Connectivity**
+- Maintain a high number of peer connections (typically 10–20+)
+- Handle peer churn, reconnections, and latency variance
+- Balance inbound and outbound traffic
+- Provide redundant propagation paths
+
+---
+
+### Explicitly Excluded Responsibilities
+
+Relay nodes intentionally exclude:
+
+- Block forging or signing
+- Consensus decision-making
+- Ledger authority
+- Governance participation
+- Long-term secret or key management
+
+This strict separation of concerns is central to Cardano’s security model.
+
+---
+
+## Role in Stake Pool Topology
+
+Internet / P2P Network
+|
+Relay Nodes
+|
+Block-Producing Node
+
+- Relay nodes connect to the global network
+- Block-producing nodes connect only to trusted relays
+- No public peer connects directly to a block-producing node
+
+---
+
+## Node Role Comparison
+
+| Capability / Property | Relay Node | Data Node | Block-Producing Node |
+|----------------------|------------|-----------|----------------------|
+| Produces blocks | No | No | Yes |
+| Holds private keys | No | No | Yes (VRF/KES) |
+| Internet-facing | Yes | Sometimes | No |
+| Primary function | Network diffusion | Read-only ledger queries | Block creation |
+| Ledger validation | Basic (for forwarding) | Full (for queries) | Full (authoritative) |
+| Runs mempool | Yes | Optional | Yes |
+| Replaceable | Yes | Yes | No |
+| Typical peer count | High (10–20+) | Low–medium | Low |
+| Exposes APIs | No | Yes | No |
+| Attack surface | Low | Medium | High |
+
+---
+
+## Operational Characteristics
+
+From an operational perspective, relay nodes:
+
+- Require good bandwidth and stable connectivity
+- Benefit from geographic distribution
+- Are safe to redeploy without key recovery
+- Are suitable for testing and experimentation
+- Contain no secrets that must be backed up
+
+---
+
+## Summary
+
+A **relay node** is a public, keyless Cardano node dedicated to the rapid forwarding of blocks and transactions. By separating networking concerns from consensus and ledger authority, relay nodes improve security, performance, and resilience across the Cardano ecosystem.
 
 ## Why Relay Nodes Matter
 
@@ -46,28 +261,7 @@ This isolation improves both **security** and **performance**.
 - Easier horizontal scaling and geographic diversity
 - Safe public exposure (keyless operation)
 
----
-
-# 2. Relay vs. Data Node vs. Block-Producing Node
-
-| Capability / Property | Relay Node | Data Node | Block-Producing Node |
-|----------------------|------------|-----------|----------------------|
-| Produces blocks | No | No | **Yes** |
-| Holds private keys | **No** | No | **Yes (VRF/KES)** |
-| Internet-facing | **Yes** | Sometimes | **No** |
-| Primary function | Network diffusion | Read-only ledger queries | Block creation |
-| Ledger validation | Basic | Full (for queries) | Full (authoritative) |
-| Runs mempool | Yes | Optional | Yes |
-| Replaceable | **Yes** | Yes | No |
-| Typical peer count | High (10–20+) | Low–medium | Low |
-| Exposes APIs | No | Yes | No |
-| Attack surface | Low | Medium | High |
-
----
-
-# 3. Architectural Diagrams
-
-## 3.1 Basic Stake Pool Topology
+## Architectural Diagrams
 
                 ┌───────────────────────────┐
                 │     Global Cardano P2P     │
@@ -91,7 +285,7 @@ This isolation improves both **security** and **performance**.
 
 ---
 
-## 3.2 Acropolis Node Roles
+## Acropolis Node Roles
 
                             ┌────────────────────────────┐
                             │         Data Nodes          │
@@ -112,9 +306,7 @@ This isolation improves both **security** and **performance**.
                │   (VRF/KES, isolated)       │   │   (VRF/KES)           │
                └────────────────────────────┘   └───────────────────────┘
 
----
-
-# 4. Use Cases
+# Use Cases
 
 ## Use Case 1 — Stake Pool Operator
 
