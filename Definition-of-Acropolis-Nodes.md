@@ -1,6 +1,6 @@
 # What Does It Mean to Be a Relay Node?
 
-[FAC Discussion](https://docs.google.com/document/d/1NiwZHMEyTzPHGeYfq1qF5YxJj5uIwqAog5ALxjTFIc8/edit?usp=sharing)
+[FAQ Discussion](https://docs.google.com/document/d/1NiwZHMEyTzPHGeYfq1qF5YxJj5uIwqAog5ALxjTFIc8/edit?usp=sharing)
 
 A **relay node** is a Cardano node whose sole purpose is to **participate in the peer-to-peer diffusion layer**—receiving blocks and transactions from other nodes and forwarding them onward—**without holding keys, producing blocks, or exposing sensitive APIs**.
 
