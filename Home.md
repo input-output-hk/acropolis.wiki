@@ -9,3 +9,5 @@ Acropolis Home (wiki)
 [[Communication]]
 
 [[AI usage]]
+
+[[Deliverables (outcomes) Planning]]
