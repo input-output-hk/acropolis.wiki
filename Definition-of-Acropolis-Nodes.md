@@ -1,5 +1,6 @@
 # What Does It Mean to Be a Relay Node?
 
+This is a place where we can discuss the relay node and save our work...then curate it back into this document.
 [FAQ Discussion](https://docs.google.com/document/d/1NiwZHMEyTzPHGeYfq1qF5YxJj5uIwqAog5ALxjTFIc8/edit?usp=sharing)
 
 A **relay node** is a Cardano node whose sole purpose is to **participate in the peer-to-peer diffusion layer**—receiving blocks and transactions from other nodes and forwarding them onward—**without holding keys, producing blocks, or exposing sensitive APIs**.
@@ -7,6 +8,22 @@ A **relay node** is a Cardano node whose sole purpose is to **participate in the
 It is an **infrastructure role**, not a consensus role.
 
 In practical terms, a relay node acts as a **network-facing buffer** that protects block-producing nodes while ensuring fast, reliable propagation of blockchain data across the Cardano network.
+
+# Relay Breakdown
+
+| Index | L0 (Relay anchor) | L1 (1st-level component) | L2 (Story-level breakdown) |
+|---|---|---|---|
+| I1 | **Relay Node** is the network “edge” that peers with the world. | **P2P Networking Layer** | Relays discover peers, maintain connections, and gossip blocks/txs so the network stays connected and censorship-resistant. |
+| I2 | Relay **feeds** candidate txs/blocks between the public network and private producers. | **Block Producer Node (BP)** | BP sits behind relays, selects txs, forges blocks when leader, and signs/serves blocks back out via relays. |
+| I3 | Relay forwards artifacts; **validation happens at nodes** (relay/BP/full). | **Consensus (Ouroboros)** | Determines who can produce a block, how chain selection works, and how the network converges on a single canonical chain. |
+| I4 | Relay propagates txs quickly; helps keep mempools “fresh” across peers. | **Ledger Rules (UTxO / Validation)** | Each node checks signatures, scripts, fees, UTxO consumption/creation, and protocol parameters before accepting txs/blocks. |
+| I5 | Relay spreads txs; helps reduce missed slots by improving propagation latency. | **Mempool & Tx Propagation** | Valid txs land in the mempool, are prioritized (fees/size/policy), and are selected by BPs to build blocks. |
+| I6 | Relay helps sync new peers; supports block fetch/headers exchange. | **Chain Sync & Block Fetch** | Nodes exchange headers, request missing blocks, verify them, and catch up safely from genesis (or checkpoints). |
+| I7 | Relay enables distribution; state is kept locally once fetched/validated. | **Chain DB / Storage** | Stores blocks, snapshots, and indexes needed for validation and fast startup; supports rollback during forks. |
+| I8 | Relay carries script-bearing txs; execution is deterministic on every validating node. | **Smart Contract Execution (Plutus)** | Scripts run under resource budgets (CPU/memory units), producing deterministic pass/fail results that the ledger enforces. |
+| I9 | Relay carries staking-related txs/certs; helps distribute stake state updates. | **Staking / Delegation / Rewards** | Stake keys register, delegate to pools, pools register/retire, rewards accrue per epoch; this drives Sybil resistance and security. |
+| I10 | Relay distributes governance txs; nodes enforce the “rules of change.” | **Governance & Protocol Updates** | Governance actions/parameters/treasury flows are submitted on-chain; nodes validate update rules and enact changes at the right time. |
+
 
 ---
 
