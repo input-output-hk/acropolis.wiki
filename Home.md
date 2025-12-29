@@ -23,7 +23,7 @@ Welcome to the Acropolis project! We're building a Cardano Node in Rust that is.
 
 [Testing Plan](https://docs.google.com/document/d/1h_3ki6IPInbWLS3c05-lL0lfwIjTyrQV-7TPK0OxC9Q/edit?tab=t.0#heading=h.afssfqus12ov) by Martin
 
-[[Communication]]
+[Communication (the Message House)](Communication)
 
 ## Process
 
