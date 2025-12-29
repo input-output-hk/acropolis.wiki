@@ -5,6 +5,8 @@ This is a place where we can discuss the relay node and save our work...then cur
 
 A **relay node** is a Cardano node whose sole purpose is to **participate in the peer-to-peer diffusion layer**—receiving blocks and transactions from other nodes and forwarding them onward—**without holding keys, producing blocks, or exposing sensitive APIs**.
 
+[Cardano Relay Node Configuration[(https://developers.cardano.org/docs/operate-a-stake-pool/relay-configuration/relay-node-configuration/)
+
 It is an **infrastructure role**, not a consensus role.
 
 In practical terms, a relay node acts as a **network-facing buffer** that protects block-producing nodes while ensuring fast, reliable propagation of blockchain data across the Cardano network.
