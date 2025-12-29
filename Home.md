@@ -30,3 +30,5 @@ Welcome to the Acropolis project! We're building a Cardano Node in Rust that is.
 [[AI Usage Policies]]
 
 [[Software Team]]
+
+[Model RACI](https://docs.google.com/spreadsheets/d/1hUG0ThYCoreJUgv-9UeWR2bfM4QRNgiqFQD7k2NbJTs/edit?gid=1429317109#gid=1429317109)
