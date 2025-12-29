@@ -357,3 +357,97 @@ This isolation improves both **security** and **performance**.
 
 **As a Security Engineer**, I want relay nodes to be keyless and disposable so that public network exposure does not increase the risk to consensus-critical infrastructure.
 
+# Wallet Node
+
+Role
+
+A wallet node is an application/service that manages keys and addresses, tracks the wallet’s UTxOs, and builds/signs/submits transactions on behalf of users. It does not participate in consensus or block production.
+
+Core capabilities
+
+Key & address management
+
+BIP-32/HD derivation (payment/stake keys), bech32 addresses, mnemonic import/restore.
+
+Support for hardware wallets; optional passphrase/encryption at rest.
+
+Wallet state tracking
+
+Maintains the set of UTxOs belonging to its addresses (and associated metadata like tokens, datums).
+
+Keeps balances per account/asset; tracks stake key registration/delegation state.
+
+Transaction construction
+
+Coin/asset selection (min-ADA rules, multi-asset bundles).
+
+Fee and size estimation; change output creation.
+
+Plutus-aware building: redeemers, datums (inline/hash), reference inputs, reference scripts, collateral, execution-unit budgeting.
+
+Signing & submission
+
+Locally signs with private keys (or delegates to hardware).
+
+Submits transactions to the network via a full node API (own node or a remote provider).
+
+Delegation & governance (Conway+)
+
+Staking certificates (register/delegate/deregister), withdrawals.
+
+Governance votes/certificates if supported by policy.
+
+Recovery & portability
+
+Deterministic restore from mnemonic; resync wallet state from chain data.
+
+Export/import of watch-only wallets (no private keys).
+
+How it gets chain data (common deployment patterns)
+
+Bundled “light” mode: connects to a Data Node (or Haskell node APIs via Ogmios/Kupo-style services) for read-only queries; keeps only wallet-scoped indices locally.
+
+Self-hosted “full” mode: runs a local full node (or data node) and queries it directly; higher reliability/privacy, more storage.
+
+Interfaces
+
+Programmatic: gRPC/REST (for apps and services), WebSocket for updates.
+
+End-user: CLI and/or GUI.
+
+dApp integration: browser extension or CIP-30-style bridge (exposes signing and submission under user consent).
+
+Security posture
+
+Key isolation: private keys never leave the wallet; optional hardware-wallet flow or air-gapped signing.
+
+Least privilege: read-only chain access; only transaction submission as a “write”.
+
+Deterministic builds & audit logs: record tx build inputs/outputs, witness counts, and hashes for support/forensics.
+
+Performance & reliability targets (typical)
+
+Sync/restore: complete restore from snapshot/back end within a bounded time (e.g., <30–60 min for active wallets).
+
+Build latency: P50/P95 transaction build (including script pre-eval) within product targets.
+
+Resilience: graceful handling of node outages; automatic resubmission/backoff; idempotent operations.
+
+Non-goals (by design)
+
+No consensus/validation beyond what’s required to build valid transactions (it trusts its data source for chain state).
+
+No block production, VRF/KES, or op-cert handling.
+
+No public mempool service (may cache pending submissions for UX, but it isn’t a relay).
+
+How it differs from other nodes
+
+Relay: network edge for propagation; no keys/tx building.
+
+Data Node: read-only chain indexing/queries at scale; no keys/tx submission.
+
+Block Producer (Praos/Leios): forges blocks; holds hot keys; sits behind relays.
+
+Wallet Node: user-facing, key-holding, builds/signs/submits transactions; relies on relay/full/data nodes for chain data and propagation.
+
