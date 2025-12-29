@@ -17,4 +17,8 @@
 
 [[AI Usage Policies]]
 
+## Management
+
+[Weekly IOE Project Status (Confluence)](https://input-output.atlassian.net/wiki/spaces/IOE/pages/5552832529/19+December+2025+IOE+Weekly+Dashboard)
+
 [Github Handles](https://docs.google.com/spreadsheets/d/1vE-WqHu9uP9ZWG3skEe7YaJKxG9M__l5zL5qDfSKXvI/edit?pli=1&gid=0#gid=0)
