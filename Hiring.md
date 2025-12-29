@@ -1,3 +1,3 @@
 Open Reqs...
 
-[Senior Rust Engineer](https://apply.workable.com/io-global/j/3353C3752C/)
+[Senior Rust Engineer (Mithril)](https://apply.workable.com/io-global/j/3353C3752C/)
