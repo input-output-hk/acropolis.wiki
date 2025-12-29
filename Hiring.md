@@ -4,6 +4,8 @@
 
 [Acropolis Rust Engineering Job Description](https://docs.google.com/document/d/1WYIXvWuDqIewV63vRB7dSZYgLb5Yud0jwOZ_jJ9vd0I/edit?tab=t.0)
 
+[Acropolis Senior Rust Engineering Job Description](https://docs.google.com/document/d/1CSezz2TtlcLzyeY9ekG_wowMif014oosliu_SUUTLvE/edit?tab=t.0)
+
 ## Process
 
 [Jira Ticket for position](https://input-output.atlassian.net/browse/ISM-1638)
