@@ -9,4 +9,4 @@
 ## Software Team
 [[Software Development Lifecycle]]
 
-[[AI Usage]]
+[[AI Usage Policies]]
