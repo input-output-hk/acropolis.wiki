@@ -20,7 +20,7 @@ Welcome to the Acropolis project!
 
 [[Communication]]
 
-[[AI usage]]
+[[AI Usage Policies]]
 
 [[Deliverables (outcomes) Planning]]
 
