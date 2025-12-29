@@ -14,3 +14,5 @@
 [[Software Development Lifecycle]]
 
 [[AI Usage Policies]]
+
+[Github Handles](https://docs.google.com/spreadsheets/d/1vE-WqHu9uP9ZWG3skEe7YaJKxG9M__l5zL5qDfSKXvI/edit?pli=1&gid=0#gid=0)
