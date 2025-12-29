@@ -11,13 +11,14 @@
 [[Hiring]]
 
 ## Software Team
-[Acropolis Team Organization](https://docs.google.com/spreadsheets/d/1d0hZsmBKgohr2T02qQz_5blDtGNtPzpCUylzFaiX1J4/edit?gid=853492417#gid=853492417)
 
 [[Software Development Lifecycle]]
 
 [[AI Usage Policies]]
 
 ## Management
+
+[Acropolis Team Organization](https://docs.google.com/spreadsheets/d/1d0hZsmBKgohr2T02qQz_5blDtGNtPzpCUylzFaiX1J4/edit?gid=853492417#gid=853492417)
 
 [Weekly IOE Project Status (Confluence)](https://input-output.atlassian.net/wiki/spaces/IOE/pages/5552832529/19+December+2025+IOE+Weekly+Dashboard)
 
