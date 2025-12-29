@@ -8,6 +8,8 @@ Welcome to the Acropolis project!
 
 * [Organized Backlog](https://github.com/orgs/input-output-hk/projects/194/views/2)
 
+* [Sundae Labs Scooper Indexer Project](https://github.com/SundaeSwap-finance/acropolis-indexer-sample)
+
 [[Project Charter]]
 
 [[Intersect]]
