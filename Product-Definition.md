@@ -6,6 +6,8 @@
 
 [Product Roadmap (under construction)](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g3b3628b9641_1_0&pli=1#slide=id.g3b3628b9641_1_0) (by Leonard and Chris)
 
+[Acropolis 2026 Roadmap](https://docs.google.com/presentation/d/1O_i93KkrpmQbZhKVQixDmXwGMgvC9hWKWly-zDmeuTA/edit?slide=id.g23c188b5994_10_0#slide=id.g23c188b5994_10_0)
+
 [[Definition of Acropolis Nodes]]
 
 ## Supporting Links
