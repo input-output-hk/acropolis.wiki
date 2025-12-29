@@ -26,6 +26,4 @@ Welcome to the Acropolis project!
 
 [[AI Usage Policies]]
 
-[[Deliverables (outcomes) Planning]]
-
 [[Software Team]]
