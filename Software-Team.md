@@ -9,6 +9,8 @@
 [[Hiring]]
 
 ## Software Team
+[Acropolis Team Organization](https://docs.google.com/spreadsheets/d/1d0hZsmBKgohr2T02qQz_5blDtGNtPzpCUylzFaiX1J4/edit?gid=853492417#gid=853492417)
+
 [[Software Development Lifecycle]]
 
 [[AI Usage Policies]]
