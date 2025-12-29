@@ -8,5 +8,5 @@
 
 [Cardano CEUC Model](https://docs.google.com/document/d/12WQ0b6YTjM6qmUIXxgfkaiYSrGk7lxpuIl9JoVA4K-w/edit?tab=t.0#heading=h.5gfpgighs25f) by Leonard
 
-[How and Why](https://docs.google.com/document/d/1-h8Allr-fq-zyIYGAq-9IGBeDL8rsSCL4x18G-rYN70/edit?pli=1&tab=t.0#heading=h.s53xqua6hosp)
+[How and Why](https://docs.google.com/document/d/1-h8Allr-fq-zyIYGAq-9IGBeDL8rsSCL4x18G-rYN70/edit?pli=1&tab=t.0#heading=h.s53xqua6hosp) by Leonard
 
