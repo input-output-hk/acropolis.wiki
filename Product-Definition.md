@@ -1,3 +1,5 @@
+[Acropolis Draft Plan, Q4 2025](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g18a9f63ec76_2_0&pli=1#slide=id.g18a9f63ec76_2_0)
+
 [[Definition of Acropolis Nodes]]
 
 [Excalidraw Whiteboard discussions](https://excalidraw.com/#room=1e0507e0334f35899fd6,RCcqgyXHML0nOCM6aIh5wQ)
