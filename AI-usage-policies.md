@@ -19,3 +19,5 @@ We desired to use some AI in the PR review process, but we haven't set that up y
 [IOE AI tooling planning](https://docs.google.com/presentation/d/1Xg-gzNwyumV7SSe47FLiaRg6LoxxP-mHCr9D4uELxig/edit?usp=sharing)
 
 [spec-kit from GitHub](https://github.com/github/spec-kit)
+
+[AI Strategy (internal)](https://docs.google.com/document/d/1zNimcNslDU_sidvSc0FkXhd6JE3uIKVY51lBdrFLp6o/edit?pli=1&tab=t.0) by Carlos Vegas Montero
