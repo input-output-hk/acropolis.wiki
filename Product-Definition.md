@@ -6,3 +6,5 @@
 
 [Communicating the Message](https://docs.google.com/presentation/d/1FxxDFlmuhOB1ZRdlJMX-lM-ME19ACH8VBteuLsvtUfE) by Rupert
 
+[Cardano CEUC Model](https://docs.google.com/document/d/12WQ0b6YTjM6qmUIXxgfkaiYSrGk7lxpuIl9JoVA4K-w/edit?tab=t.0#heading=h.5gfpgighs25f) by Leonard
+
