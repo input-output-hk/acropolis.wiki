@@ -1,4 +1,7 @@
-Welcome to the Acropolis project!
+Welcome to the Acropolis project! We're building a Cardano Node in Rust that is...
+* Easy to Access
+* Friendly to Developers
+* Modular and Scalable
 
 [Github Project](https://github.com/orgs/input-output-hk/projects/194)
 
