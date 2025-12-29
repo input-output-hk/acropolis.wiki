@@ -12,7 +12,7 @@ Welcome to the Acropolis project!
 
 [[Project Charter]]
 
-[[Intersect]]
+[[Intersect Project Funding]]
 
 [[Product Definition]] (active)
 
