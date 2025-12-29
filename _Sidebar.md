@@ -4,10 +4,14 @@
 
 [[Intersect]]
 
+## Core Functions
+
 [[Communication]]
 
 [[Product Definition]]
 * [[Definition-of-Acropolis-Nodes]]
+
+## Process
 
 [[AI Usage Policies]]
 
