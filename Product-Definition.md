@@ -1,4 +1,4 @@
-[Acropolis Draft Plan, Q4 2025](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g18a9f63ec76_2_0&pli=1#slide=id.g18a9f63ec76_2_0)
+[Acropolis Draft Plan, Q4 2025](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g18a9f63ec76_2_0&pli=1#slide=id.g18a9f63ec76_2_0) by Leonard
 
 [[Definition of Acropolis Nodes]]
 
