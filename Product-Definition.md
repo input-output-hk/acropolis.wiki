@@ -1,6 +1,3 @@
-## Historical
-[Acropolis Draft Plan, Q4 2025](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g18a9f63ec76_2_0&pli=1#slide=id.g18a9f63ec76_2_0) by Leonard
-
 ## Active
 [Acropolis Message House](https://docs.google.com/document/d/1HPh8-mSmc9yzVcmr9Yfj5HbbGlANtJ4guy2-nNxowas/edit?tab=t.0#heading=h.mufvwtvwcp1u) by Leonard
 
@@ -9,8 +6,6 @@
 [[Definition of Acropolis Nodes]]
 
 ## Supporting Links
-
-[Old Product Roadmap (under construction)](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g3b3628b9641_1_0&pli=1#slide=id.g3b3628b9641_1_0) (by Leonard and Chris)
 
 [Excalidraw Whiteboard discussions](https://excalidraw.com/#room=1e0507e0334f35899fd6,RCcqgyXHML0nOCM6aIh5wQ)
 
@@ -23,4 +18,9 @@
 [Some Use Cases](https://input-output.atlassian.net/wiki/spaces/IOEPRODUCT/pages/5416583246/Acropolis+Cardano+Node) by Sharan
 
 [Chang User Stories](https://docs.google.com/document/d/1-O_zO7UxOchZNkp4B_dieRVYNFhHq7KfzgknJSm6fl8/edit?pli=1&tab=t.0#heading=h.47d8i1x83w3t)
+
+## Historical
+[Acropolis Draft Plan, Q4 2025](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g18a9f63ec76_2_0&pli=1#slide=id.g18a9f63ec76_2_0) by Leonard
+
+[Old Product Roadmap (early draft. not active)](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g3b3628b9641_1_0&pli=1#slide=id.g3b3628b9641_1_0) (by Leonard and Chris)
 
