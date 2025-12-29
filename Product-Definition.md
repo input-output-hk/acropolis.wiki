@@ -7,6 +7,8 @@
 
 ## Supporting Links
 
+[[Deliverables (outcomes) Planning]]
+
 [Excalidraw Whiteboard discussions](https://excalidraw.com/#room=1e0507e0334f35899fd6,RCcqgyXHML0nOCM6aIh5wQ) (Acropolis Team)
 
 [Communicating the Message](https://docs.google.com/presentation/d/1FxxDFlmuhOB1ZRdlJMX-lM-ME19ACH8VBteuLsvtUfE) by Rupert
