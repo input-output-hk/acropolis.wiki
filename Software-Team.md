@@ -3,6 +3,8 @@
 
 [__Employee Guide__ (Jupiter Notebook)](https://notebooklm.google.com/notebook/19271702-fe9b-42f9-98b1-033c8cd0a695)
 
+[Concur Expense Reporting](https://us2.concursolutions.com/nui/signin)
+
 ## Hiring process
 [[Hiring]]
 
