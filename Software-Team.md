@@ -7,6 +7,8 @@
 
 [Hardware Reimbursement Policy](https://docs.google.com/document/d/1kYGJ13ODbVcL3Qixt64iWBr2RMIlFU5uxidLqHr5Oeg/edit?tab=t.0)
 
+[Trip It](https://www.tripit.com/account/login)
+
 ## Hiring process
 [[Hiring]]
 
