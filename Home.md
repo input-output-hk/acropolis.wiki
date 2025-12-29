@@ -22,7 +22,7 @@ Welcome to the Acropolis project!
 
 [[Communication]]
 
-## Processes
+## Process
 
 [[AI Usage Policies]]
 
