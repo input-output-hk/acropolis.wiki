@@ -21,6 +21,8 @@
 
 [Chang User Stories](https://docs.google.com/document/d/1-O_zO7UxOchZNkp4B_dieRVYNFhHq7KfzgknJSm6fl8/edit?pli=1&tab=t.0#heading=h.47d8i1x83w3t) by Leonard
 
+[Acropolis and Blueprints](https://docs.google.com/presentation/d/17y4REc1ER5B1LME-bmCxGY_Wu3SNlMybKE8G7CJfvvU/edit?slide=id.p&pli=1#slide=id.p) by Geoff
+
 ## Historical
 [Acropolis Draft Plan, Q4 2025](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g18a9f63ec76_2_0&pli=1#slide=id.g18a9f63ec76_2_0) by Leonard
 
