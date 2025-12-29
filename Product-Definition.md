@@ -12,3 +12,5 @@
 
 [How and Why](https://docs.google.com/document/d/1-h8Allr-fq-zyIYGAq-9IGBeDL8rsSCL4x18G-rYN70/edit?pli=1&tab=t.0#heading=h.s53xqua6hosp) by Leonard
 
+[Some Use Cases](https://input-output.atlassian.net/wiki/spaces/IOEPRODUCT/pages/5416583246/Acropolis+Cardano+Node) by Sharan
+
