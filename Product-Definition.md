@@ -1,7 +1,7 @@
 ## Active
 [Acropolis Message House](https://docs.google.com/document/d/1HPh8-mSmc9yzVcmr9Yfj5HbbGlANtJ4guy2-nNxowas/edit?tab=t.0#heading=h.mufvwtvwcp1u) by Leonard
 
-[Acropolis 2026 Roadmap](https://docs.google.com/presentation/d/1O_i93KkrpmQbZhKVQixDmXwGMgvC9hWKWly-zDmeuTA/edit?slide=id.g23c188b5994_10_0#slide=id.g23c188b5994_10_0) (Leonard and Chris)
+[Acropolis 2026 Roadmap](https://docs.google.com/presentation/d/1O_i93KkrpmQbZhKVQixDmXwGMgvC9hWKWly-zDmeuTA/edit?slide=id.g23c188b5994_10_0#slide=id.g23c188b5994_10_0) by Leonard and Chris
 
 [[Definition of Acropolis Nodes]]
 
