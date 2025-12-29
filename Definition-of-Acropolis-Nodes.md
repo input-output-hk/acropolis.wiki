@@ -217,33 +217,33 @@ Block-Producing Node
 
 ---
 
-## Node Role Comparison (Relay vs Data vs Block Producer vs Wallet)
+## Node Role Comparison (Data vs Wallet vs Relay vs Block Producer)
 
-| Capability / Property | Relay Node | Data Node | Block-Producing Node | Wallet Node |
+| Capability / Property | Data Node | Wallet Node | Relay Node | Block-Producing Node |
 |---|---|---|---|---|
-| Produces blocks | No | No | Yes | **No** |
-| Holds private keys | No | No | Yes (VRF/KES) | **Yes** (payment/stake; often HW wallet) |
-| Internet-facing | Yes | Sometimes | No | **Usually No** (local or behind gateway) |
-| Primary function | Network diffusion | Read-only ledger queries | Block creation | **Key/address mgmt; UTxO tracking; tx build/sign/submit** |
-| Ledger validation | Basic (for forwarding) | Full (for queries) | Full (authoritative) | **Minimal** (relies on backend data) |
-| Runs mempool | Yes | Optional | Yes | **No** |
-| Replaceable | Yes | Yes | No | **Yes** (if keys/mnemonics backed up) |
-| Typical peer count | High (10–20+) | Low–Medium | Low | **Very low** (1–3 backends) |
-| Exposes APIs | No | Yes | No | **Yes** (CLI/REST/GUI; CIP-30 bridge) |
-| Attack surface | Low | Medium | High | **Medium** (key custody risk) |
-| Address/Key management | No | No | No (ops keys only) | **Yes** (HD derivation, import/export) |
-| Restore from mnemonic | No | No | No | **Yes** (deterministic restore; watch-only) |
-| Hardware wallet support | No | No | No | **Yes** (USB/BLE; external signing) |
-| Transaction construction | No | No | No | **Yes** (coin/asset select, change, fee/size est.) |
-| Plutus awareness | No | Read/inspect only | Executes in block assembly | **Build-time only** (datums, redeemers, reference inputs/scripts, collateral) |
-| Delegation/Governance | No | Query only | Applies certs in blocks | **Yes** (build/sign staking certs, votes; submit) |
-| Chain data dependency | Peers | Indexed storage + peers | Full ledger + peers | **Backend node/API** (data + submit endpoints) |
-| Mempool visibility | For relay policy | Optional read-only | Full | **No** (may track own pending set) |
-| Local storage footprint | Small | Medium→Large (indexes) | Large (full chain/state) | **Small** (keys + wallet indices) |
-| Typical interfaces | P2P only | gRPC/REST for queries | P2P only | **CLI/REST/GUI; browser bridge** |
-| SLO highlights | Propagation latency | Tip lag; query P50/P95 | Production & propagation | **Build latency; restore time; submit success rate** |
+| Produces blocks | No | **No** | No | Yes |
+| Holds private keys | No | **Yes** (payment/stake; often HW wallet) | No | Yes (VRF/KES) |
+| Internet-facing | Sometimes | **Usually No** (local or behind gateway) | Yes | No |
+| Primary function | Read-only ledger queries | **Key/address mgmt; UTxO tracking; tx build/sign/submit** | Network diffusion | Block creation |
+| Ledger validation | Full (for queries) | **Minimal** (relies on backend data) | Basic (for forwarding) | Full (authoritative) |
+| Runs mempool | Optional | **No** | Yes | Yes |
+| Replaceable | Yes | **Yes** (if keys/mnemonics backed up) | Yes | No |
+| Typical peer count | Low–Medium | **Very low** (1–3 backends) | High (10–20+) | Low |
+| Exposes APIs | Yes | **Yes** (CLI/REST/GUI; CIP-30 bridge) | No | No |
+| Attack surface | Medium | **Medium** (key custody risk) | Low | High |
+| Address/Key management | No | **Yes** (HD derivation, import/export) | No | No (ops keys only) |
+| Restore from mnemonic | No | **Yes** (deterministic restore; watch-only) | No | No |
+| Hardware wallet support | No | **Yes** (USB/BLE; external signing) | No | No |
+| Transaction construction | No | **Yes** (coin/asset select, change, fee/size est.) | No | No |
+| Plutus awareness | Read/inspect only | **Build-time only** (datums, redeemers, ref inputs/scripts, collateral) | No | Executes in block assembly |
+| Delegation/Governance | Query only | **Yes** (build/sign staking certs, votes; submit) | No | Applies certs in blocks |
+| Chain data dependency | Indexed storage + peers | **Backend node/API** (data + submit endpoints) | Peers | Full ledger + peers |
+| Mempool visibility | Optional read-only | **No** (may track own pending set) | For relay policy | Full |
+| Local storage footprint | Medium→Large (indexes) | **Small** (keys + wallet indices) | Small | Large (full chain/state) |
+| Typical interfaces | gRPC/REST for queries | **CLI/REST/GUI; browser bridge** | P2P only | P2P only |
+| SLO highlights | Tip lag; query P50/P95 | **Build latency; restore time; submit success rate** | Propagation latency | Production & propagation |
 
-### Glossary (brief)
+## Glossary (brief)
 - **VRF/KES:** Keys used by block producers for leader election (VRF) and block signing (KES).  
 - **UTxO:** Unspent Transaction Output—wallet balances are tracked as sets of UTxOs.  
 - **CIP-30 bridge:** Browser wallet API that dApps use to request addresses, signatures, and transaction submission from the user’s wallet.  
