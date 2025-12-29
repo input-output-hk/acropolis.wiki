@@ -14,11 +14,15 @@ Welcome to the Acropolis project!
 
 [Intersect Project Funding](Intersect)
 
+## Core Functions
+
 [[Product Definition]] (active)
 
 [Testing Plan](https://docs.google.com/document/d/1h_3ki6IPInbWLS3c05-lL0lfwIjTyrQV-7TPK0OxC9Q/edit?tab=t.0#heading=h.afssfqus12ov) by Martin
 
 [[Communication]]
+
+## Processes
 
 [[AI Usage Policies]]
 
