@@ -3,6 +3,8 @@
 
 [__Employee Guide__ (Jupiter Notebook)](https://notebooklm.google.com/notebook/19271702-fe9b-42f9-98b1-033c8cd0a695)
 
+------------------
+
 [Concur Expense Reporting](https://us2.concursolutions.com/nui/signin) and [Concur Handbook](https://docs.google.com/document/d/1alqmO0wqzVRwm-3Lrl0YF494EO1mzzhjs57wKWl-5bM/edit?tab=t.0)
 
 [Hardware Reimbursement Policy](https://docs.google.com/document/d/1kYGJ13ODbVcL3Qixt64iWBr2RMIlFU5uxidLqHr5Oeg/edit?tab=t.0)
