@@ -14,3 +14,5 @@
 
 [Some Use Cases](https://input-output.atlassian.net/wiki/spaces/IOEPRODUCT/pages/5416583246/Acropolis+Cardano+Node) by Sharan
 
+[Chang User Stories](https://docs.google.com/document/d/1-O_zO7UxOchZNkp4B_dieRVYNFhHq7KfzgknJSm6fl8/edit?pli=1&tab=t.0#heading=h.47d8i1x83w3t)
+
