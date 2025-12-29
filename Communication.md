@@ -4,4 +4,4 @@
 
 ## Articles about Acropolis
 
-[Making Cardano easier to access](https://www.iog.io/news/breaking-down-the-walls-making-cardano-more-developer-friendly)
+[Making Cardano easier to access](https://www.iog.io/news/breaking-down-the-walls-making-cardano-more-developer-friendly) by Paul
