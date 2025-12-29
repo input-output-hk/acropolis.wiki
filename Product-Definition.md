@@ -2,5 +2,7 @@
 
 [Excalidraw Whiteboard discussions](https://excalidraw.com/#room=1e0507e0334f35899fd6,RCcqgyXHML0nOCM6aIh5wQ)
 
-[Product Roadmap (under construction)](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g3b3628b9641_1_0&pli=1#slide=id.g3b3628b9641_1_0)
+[Product Roadmap (under construction)](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g3b3628b9641_1_0&pli=1#slide=id.g3b3628b9641_1_0) (by Leonard and Chris)
+
+[Communicating the Message](https://docs.google.com/presentation/d/1FxxDFlmuhOB1ZRdlJMX-lM-ME19ACH8VBteuLsvtUfE) by Rupert
 
