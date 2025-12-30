@@ -3,6 +3,8 @@ Welcome to the Acropolis project! We're building a Cardano Node in Rust that is.
 * Friendly to Developers
 * Modular and Scalable
 
+[Acropolis Github Repo](https://github.com/input-output-hk/acropolis)
+
 [Github Project](https://github.com/orgs/input-output-hk/projects/194)
 
 * [Roadmap](https://github.com/orgs/input-output-hk/projects/194/views/4)
