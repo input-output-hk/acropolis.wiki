@@ -7,13 +7,15 @@
 
 ## Supporting Links
 
+[Use Cases](https://docs.google.com/document/d/1zor-D5d2lpvngrHy-Y2KIMvUtHtLVbkUo5sNdZNUbNs/edit?pli=1&tab=t.0#heading=h.rzebzz5tocp1) by Rupert
+
 [[Deliverables (outcomes) Planning]]
 
 [Excalidraw Whiteboard discussions](https://excalidraw.com/#room=1e0507e0334f35899fd6,RCcqgyXHML0nOCM6aIh5wQ) (Acropolis Team)
 
 [Communicating the Message](https://docs.google.com/presentation/d/1FxxDFlmuhOB1ZRdlJMX-lM-ME19ACH8VBteuLsvtUfE) by Rupert
 
-[Cardano CEUC Model](https://docs.google.com/document/d/12WQ0b6YTjM6qmUIXxgfkaiYSrGk7lxpuIl9JoVA4K-w/edit?tab=t.0#heading=h.5gfpgighs25f) by Leonard
+[Cardano CEUC Use Cases](https://docs.google.com/document/d/12WQ0b6YTjM6qmUIXxgfkaiYSrGk7lxpuIl9JoVA4K-w/edit?tab=t.0#heading=h.5gfpgighs25f) by Leonard
 
 [How and Why](https://docs.google.com/document/d/1-h8Allr-fq-zyIYGAq-9IGBeDL8rsSCL4x18G-rYN70/edit?pli=1&tab=t.0#heading=h.s53xqua6hosp) by Leonard
 
