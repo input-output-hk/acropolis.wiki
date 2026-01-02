@@ -9,8 +9,6 @@
 
 ## Supporting Links
 
-[Use Cases](https://docs.google.com/document/d/1zor-D5d2lpvngrHy-Y2KIMvUtHtLVbkUo5sNdZNUbNs/edit?pli=1&tab=t.0#heading=h.rzebzz5tocp1) by Rupert
-
 [[Deliverables (outcomes) Planning]]
 
 [Excalidraw Whiteboard discussions](https://excalidraw.com/#room=1e0507e0334f35899fd6,RCcqgyXHML0nOCM6aIh5wQ) (Acropolis Team)
@@ -27,8 +25,11 @@
 
 [Acropolis and Blueprints](https://docs.google.com/presentation/d/17y4REc1ER5B1LME-bmCxGY_Wu3SNlMybKE8G7CJfvvU/edit?slide=id.p&pli=1#slide=id.p) by Geoff
 
-## Historical
+## Historical (inactive)
 [Acropolis Draft Plan, Q4 2025](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g18a9f63ec76_2_0&pli=1#slide=id.g18a9f63ec76_2_0) by Leonard
 
 [Old Product Roadmap (early draft. not active)](https://docs.google.com/presentation/d/1XsntjMUqzmuCCifWEGCMVD4_lV04sen4K39HPR8_cFE/edit?slide=id.g3b3628b9641_1_0&pli=1#slide=id.g3b3628b9641_1_0) by Leonard and Chris
+
+[Use Cases](https://docs.google.com/document/d/1zor-D5d2lpvngrHy-Y2KIMvUtHtLVbkUo5sNdZNUbNs/edit?pli=1&tab=t.0#heading=h.rzebzz5tocp1) by Rupert
+
 
