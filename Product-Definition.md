@@ -7,7 +7,7 @@
 
 [Acropolis Use Case Models](https://docs.google.com/document/d/1UbitwgoWzB89od828VkWcDQC-t9HaMuG1RcZv9WjPYs/edit?tab=t.0) under construction
 
-[Component Inventory](https://docs.google.com/spreadsheets/d/1b75hZ5y_jc6SKdDXCuBl6v-_70BHL9zH9KuGLRq8Bog/edit?gid=979690563#gid=979690563)
+[Component Inventory](https://docs.google.com/spreadsheets/d/1b75hZ5y_jc6SKdDXCuBl6v-_70BHL9zH9KuGLRq8Bog/edit?gid=979690563#gid=979690563) spread sheet
 
 [[Work Breakdown by Use Case]] by Chris
 
