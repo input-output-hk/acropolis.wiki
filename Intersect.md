@@ -1,5 +1,5 @@
 ## Milestone Docs (see section 5 for Acropolis)
-[Treasury Milestones](https://docs.google.com/spreadsheets/d/1yLZUNf2JQPCB4p708rri_4qu6QwExSWWXF8jWoKVF9o/edit?gid=0#gid=0)
+[Treasury Milestones](https://docs.google.com/spreadsheets/d/1yLZUNf2JQPCB4p708rri_4qu6QwExSWWXF8jWoKVF9o/edit?gid=0#gid=0) (Google Sheet)
 
 ## Completion of Milestones
 ### 31-Dec-2025
