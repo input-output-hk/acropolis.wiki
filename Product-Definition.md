@@ -1,4 +1,7 @@
 ## Active
+
+[Plan for the Jan 20, '26 plan](https://docs.google.com/document/d/1qMZM1zlOK8n1OAklWglu1G_49tXcCNi1rylWDNsb10E/edit?tab=t.0) live
+
 [Acropolis Message House](https://docs.google.com/document/d/1HPh8-mSmc9yzVcmr9Yfj5HbbGlANtJ4guy2-nNxowas/edit?tab=t.0#heading=h.mufvwtvwcp1u) by Leonard
 
 [Acropolis Delivery Strategy 2026](https://docs.google.com/presentation/d/1O_i93KkrpmQbZhKVQixDmXwGMgvC9hWKWly-zDmeuTA/edit?slide=id.g23c188b5994_10_0#slide=id.g23c188b5994_10_0) by Leonard and Chris
