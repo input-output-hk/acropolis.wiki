@@ -162,7 +162,7 @@ Only until we have a dashboard up and running,
 * Async weekly update: authored by Leonard, reviewed by Chris, includes: Done / Next / Risks / Decisions needed
 * Monthly status update: authored by Anita, derived from the weekly updates, focused on milestones, trends, and executive-level narrative
 
-## Acropolis — Issue Escalation Playbook + Cross-Functional Leaders Forum (Pattern A)
+## Acropolis — Issue Escalation Playbook + Cross-Functional Leaders Forum
 
 The Project Leader participates in the cross-functional forum as an integrator/facilitator for execution, but the forum is led by **Anita (Delivery)**.
 
@@ -216,7 +216,7 @@ Every escalated decision produces a decision record (location defined by the Pro
 
 ---
 
-## 2) Cross-Functional Leaders Forum (Pattern A, Led by Anita)
+## 2) Cross-Functional Leaders Forum (Led by Anita)
 
 ### Name
 **Acropolis Cross-Functional Leaders Forum (XFN Forum)**
