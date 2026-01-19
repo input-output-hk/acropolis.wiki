@@ -96,55 +96,48 @@ Decides:
   * Executive briefings: preparing concise briefings as needed for upper management (risks, asks, decisions, progress)
   * Integration readiness: preventing dependency surprises and ensuring integration work is scheduled, staffed, and tracked
 
-Quality Lead (Martin)
+### Quality Lead (Martin)
 
 Charter: Own quality strategy and release confidence; define and operate the test and validation gates that prevent regressions and “false done.”
 Decides:
 
-    Test strategy (unit/integration/system), coverage expectations, and test environments
+* Test strategy (unit/integration/system), coverage expectations, and test environments
+* Release qualification gates; defect severity taxonomy and triage rules
+* When to stop-the-line due to quality risk (with clear criteria)
+* Accountable for: measurable quality improvements, predictable release readiness, and transparent defect posture.
 
-    Release qualification gates; defect severity taxonomy and triage rules
-
-    When to stop-the-line due to quality risk (with clear criteria)
-    Accountable for: measurable quality improvements, predictable release readiness, and transparent defect posture.
-
-Product Manager (Carlos)
+### Product Manager (Carlos)
 
 Charter: Own product intent: use cases, prioritization, acceptance criteria, and customer feedback loops; ensure what is built delivers real-world value and is adoptable.
 Decides:
 
-    Use-case prioritization and MVP definitions (within program constraints)
+* Use-case prioritization and MVP definitions (within program constraints)
+* Acceptance criteria and user-facing success metrics
+* Pilot selection and customer discovery cadence; feedback incorporation process
+* Accountable for: building the right thing; preventing misaligned work and ensuring adoption readiness.
 
-    Acceptance criteria and user-facing success metrics
-
-    Pilot selection and customer discovery cadence; feedback incorporation process
-    Accountable for: building the right thing; preventing misaligned work and ensuring adoption readiness.
-
-Comms (Rupert)
+### Communications/Community (Rupert)
 
 Charter: Own community communications and external narrative hygiene; create predictable outbound updates and structured inbound feedback to reduce ad-hoc interrupts.
 Decides:
 
-    Update cadence, formats, and channels for community/project communications
+* Update cadence, formats, and channels for community/project communications
+* Release communications plan, changelog framing, and feedback intake mechanisms
+* Community Q&A workflows and escalation routing
+* Accountable for: consistent messaging, reduced stakeholder noise, and high-signal feedback loops.
 
-    Release communications plan, changelog framing, and feedback intake mechanisms
-
-    Community Q&A workflows and escalation routing
-    Accountable for: consistent messaging, reduced stakeholder noise, and high-signal feedback loops.
-
-Formal Methods (Ramsay)
+### Formal Methods (Ramsay)
 
 Charter: Provide assurance on high-risk components through specs, proofs, and/or rigorous validation; define where formal methods add the most leverage and integrate it into delivery gates.
 Decides:
 
-    What gets specified/verified and at what depth (based on risk)
+* What gets specified/verified and at what depth (based on risk)
+* Proof/spec deliverables and acceptance criteria for “assurance complete”
+* Review checkpoints for correctness-critical modules
+* Accountable for: assurance that is targeted, schedule-aware, and materially reduces risk.
+* How empowerment works day-to-day (intent language)
 
-    Proof/spec deliverables and acceptance criteria for “assurance complete”
-
-    Review checkpoints for correctness-critical modules
-    Accountable for: assurance that is targeted, schedule-aware, and materially reduces risk.
-
-How empowerment works day-to-day (intent language)
+## Intentions - Not Permission
 
 Team members and leads should act using intent statements:
 
@@ -153,20 +146,25 @@ Team members and leads should act using intent statements:
 Leadership responds with constraints and checks—not permission—unless escalation thresholds are triggered.
 Suggested minimal cadence (so this stays lightweight)
 
-    Program Leadership Core: 2×/week, 30m (exceptions only)
+## Meetings
 
-    Cross-functional leads sync (Anita, Martin, Carlos, Rupert, Ramsay): 1×/week, 45m (exceptions only)
+Meetings are for doing work, certifying decisions, processes and deliverables - not for status updates.
+Only actors attend meetings. Observers can read the notes.
 
-    Async weekly update: authored by Leonard, reviewed by Chris, includes: Done / Next / Risks / Decisions needed
+* Developer standups, according the Project Leader.
+* Program Leadership Core: 2×/week, 30m (exceptions only)
+* Cross-functional leads sync (Anita, Martin, Carlos, Rupert, Ramsay): 1×/week, 45m (exceptions only)
 
-    Monthly status update: authored by Anita, derived from the weekly updates, focused on milestones, trends, and executive-level narrative
+## Status Reports
 
-====================
+Only until we have a dashboard up and running,
 
-# Acropolis — Issue Escalation Playbook + Cross-Functional Leaders Forum (Pattern A)
+* Async weekly update: authored by Leonard, reviewed by Chris, includes: Done / Next / Risks / Decisions needed
+* Monthly status update: authored by Anita, derived from the weekly updates, focused on milestones, trends, and executive-level narrative
 
-This one-pager defines how Acropolis handles cross-functional issues while preserving autonomy and delivery integrity.  
-**Pattern A:** The Project Leader participates in the cross-functional forum as an integrator/facilitator for execution, but the forum is led by **Anita (Delivery)**.
+## Acropolis — Issue Escalation Playbook + Cross-Functional Leaders Forum (Pattern A)
+
+The Project Leader participates in the cross-functional forum as an integrator/facilitator for execution, but the forum is led by **Anita (Delivery)**.
 
 ----
 
@@ -210,7 +208,7 @@ Escalations missing these fields are returned for completion.
 - **Leonard (Project Leader)** ensures accepted actions are reflected in the execution system (backlog/WIP/milestone plan).
 - **Urgent escalations (within 48 hours):** Anita coordinates completion of the escalation packet and routes it to the Core; Leonard provides plan/schedule options and impacts.
 
-### Decision logging (non-negotiable)
+### Decision logging
 Every escalated decision produces a decision record (location defined by the Program Leadership Core):
 - decision, owner, date
 - rationale (2–3 bullets)
@@ -238,7 +236,7 @@ This is **not** an engineering status meeting.
 - **Anita (Delivery)** — forum lead; dependencies + external milestone delivery artifacts
 - **Leonard (Project Leader)** — execution integrator (backlog/WIP/milestones), ensures actions land in the plan
 - **Martin (Quality Lead)** — test strategy + quality gates
-- **Reliability Lead (SRE)** — SLOs + operational/performance gates (include when reliability/perf is in scope)
+- **Jon (SRE)** — SLOs + operational/performance gates (include when reliability/perf is in scope)
 - **Carlos (Product Manager)** — acceptance criteria + customer feedback loops
 - **Rupert (Comms)** — community commitments + release comms
 - **Ramsay (Formal Methods)** — assurance scope + proof/spec gates
@@ -290,165 +288,3 @@ Each functional lead submits 3 bullets:
 - **Leonard** integrates outcomes into execution (backlog/WIP/milestones); he does not approve functional decisions.
 - No “parking lot” discussions: if it needs work, it becomes a tracked action.
 - If it crosses a threshold, it becomes an escalation packet—no vague “FYIs.”
-
----
-
-## Stop-the-line protocol (recommended)
-Any of the following can invoke stop-the-line for a specific milestone/release gate:
-- **Martin (Quality Lead)**
-- **Reliability Lead (SRE)**
-- **Ramsay (Formal Methods)**
-
-Invocation must include:
-- the failing gate,
-- evidence link,
-- recommended remediation path.
-
-Stop-the-line triggers a Program Leadership Core decision within 24–48 hours.
-
-
-===============
-
-# Acropolis Operating Model: Roles, Charters, and Decision Rights
-
-## Role list (assigned)
-- **Acropolis Team Lead (Chris)**
-- **Project Leader (Leonard)**
-- **Delivery (Anita)**
-- **Architect (Paul)**
-- **Quality Lead (Martin)**
-- **Reliability Lead** *(TBD / assign as needed)*
-- **Product Manager (Carlos)**
-- **Comms (Community Communications) (Rupert)**
-- **Formal Methods (Ramsay)**
-
----
-
-## Program Leadership Core
-**Chris (Team Lead) + Leonard (Project Leader) + Paul (Architect)** form the **Program Leadership Core**.
-
-**Purpose:** Maintain delivery integrity, technical coherence, and stakeholder trust without centralizing day-to-day decisions.  
-**Cadence:** 2×/week, 30 minutes, **exceptions only** (risks, decisions needed, dependency escalations, milestone health).
-
----
-
-## Escalation thresholds (when decisions must come to the Core)
-Escalate if a decision:
-- threatens a milestone by **> 2 weeks**
-- changes a **cross-stream interface** or architectural contract
-- changes **externally visible behavior** or API contracts
-- increases **correctness, security, or consensus** risk
-- increases **operational risk** (SLO/perf/regression risk, data loss risk)
-- requires **headcount/budget** changes
-- creates or modifies a **public commitment** (scope/dates)
-- triggers a **stop-the-line gate** (Quality / Reliability / Formal Methods)
-
-Everything else should be decided by the relevant owner below.
-
----
-
-## Role charters and decision rights
-
-### Acropolis Team Lead (Chris)
-**Charter:** Own overall mission, quality bar, and delivery outcomes for Acropolis; protect focus, ensure alignment across functions, and sponsor AI strategy and spec-driven development initiatives.  
-**Decides:**
-- External commitments (dates, scope promises, partner commitments)
-- Scope boundaries and what is explicitly out of scope
-- Risk acceptance (what ships with known issues, what cannot)
-- Budget and staffing changes, role allocation, major prioritization conflicts
-- “Non-negotiables” (security posture, correctness bar, release readiness rules)
-**Accountable for:** Final delivery outcomes, stakeholder alignment, and maintaining an empowered operating model.
-
-### Project Leader (Leonard)
-**Charter:** Run the execution engine: planning, flow, backlog integrity, milestone tracking, and reporting; enforce operational discipline so teams can ship predictably.  
-**Decides:**
-- Planning cadence, backlog structure, and WIP policy (within agreed constraints)
-- Sequencing and scope slicing to hit milestones
-- Definition of Ready enforcement and intake triage
-- Routine weekly status updates (authorship), program dashboards, and meeting hygiene
-**Accountable for:** Delivery predictability and transparency; surfacing risks early with clear options.
-
-### Delivery (Anita)
-**Charter:** Own cross-project dependencies, integration readiness, and coordination with other internal initiatives; ensure external milestones are delivered with complete acceptance artifacts and executive-ready reporting.  
-**Decides:**
-- Dependency register format, owners, due dates, and readiness criteria
-- Integration plans and handshake milestones with partner teams
-- Escalation paths and follow-up cadence for blocked items
-- Operational workflow for external milestone delivery (e.g., Intersect), including evidence collection and submission process
-- Planning logistics for offsites, hackathons, and major team meetings that support delivery outcomes
-**Accountable for:**
-- **External milestone delivery management:** tracking/scheduling/landing milestones with required evidence
-- **Milestone acceptance artifacts:** ownership of acceptance forms and completeness of supporting documentation
-- **Monthly status reporting:** producing monthly updates derived from weekly updates (milestones, trends, narrative)
-- **Executive briefings:** concise briefings for upper management (risks, asks, decisions, progress)
-- **Integration readiness:** preventing dependency surprises; ensuring integration work is scheduled, staffed, and tracked
-
-### Architect (Paul)
-**Charter:** Maintain architecture coherence, interface stability, and technical integrity across streams; ensure modularity goals are preserved while enabling delivery.  
-**Decides:**
-- Cross-stream interface designs, module boundaries, and technical standards
-- Reference architectures for key subsystems (sync, validation, storage, APIs, runtime)
-- Technical decision facilitation across teams; resolves design conflicts
-**Accountable for:** A coherent system that can evolve safely; minimizing architectural drift and integration risk.
-
-### Quality Lead (Martin)
-**Charter:** Own quality strategy and release confidence; define and operate the test and validation gates that prevent regressions and “false done.”  
-**Decides:**
-- Test strategy (unit/integration/system), coverage expectations, and test environments
-- Release qualification gates; defect severity taxonomy and triage rules
-- When to stop-the-line due to quality risk (with clear criteria)
-**Accountable for:** Measurable quality improvements, predictable release readiness, and transparent defect posture.
-
-### Reliability Lead *(TBD / assign as needed)*
-**Charter:** Own operability, performance, and reliability posture (SLOs/SLIs); ensure the system is supportable and resilient under realistic conditions.  
-**Decides:**
-- SLOs/SLIs, observability requirements, performance test plan and environments
-- Operational readiness gates (runbooks, alerting, game-days) and incident posture
-- Reliability “stop-the-line” criteria for releases/milestones (with evidence)
-**Accountable for:** Preventing operational surprises; keeping reliability risks visible and managed.
-
-### Product Manager (Carlos)
-**Charter:** Own product intent: use cases, prioritization, acceptance criteria, and customer feedback loops; ensure what is built delivers real-world value and is adoptable.  
-**Decides:**
-- Use-case prioritization and MVP definitions (within program constraints)
-- Acceptance criteria and user-facing success metrics
-- Pilot selection and customer discovery cadence; feedback incorporation process
-**Accountable for:** Building the right thing; preventing misaligned work and ensuring adoption readiness.
-
-### Comms (Community Communications) (Rupert)
-**Charter:** Own community communications and external narrative hygiene; create predictable outbound updates and structured inbound feedback to reduce ad-hoc interrupts.  
-**Decides:**
-- Update cadence, formats, and channels for community/project communications
-- Release communications plan, changelog framing, and feedback intake mechanisms
-- Community Q&A workflows and escalation routing
-**Accountable for:** Consistent messaging, reduced stakeholder noise, and high-signal feedback loops.
-
-### Formal Methods (Ramsay)
-**Charter:** Provide assurance on high-risk components through specs, proofs, and/or rigorous validation; define where formal methods add the most leverage and integrate it into delivery gates.  
-**Decides:**
-- What gets specified/verified and at what depth (based on risk)
-- Proof/spec deliverables and acceptance criteria for “assurance complete”
-- Review checkpoints for correctness-critical modules
-**Accountable for:** Assurance that is targeted, schedule-aware, and materially reduces risk.
-
----
-
-## How empowerment works day-to-day (intent language)
-Team members and leads should act using intent statements:
-
-> “My intent is to ___ because ___. Constraints are ___. Success looks like ___. I’m proceeding unless there’s a blocker by ___.”
-
-Leadership responds with constraints and checks—not permission—unless escalation thresholds are triggered.
-
----
-
-## Suggested minimal cadence (so this stays lightweight)
-- **Program Leadership Core:** 2×/week, 30m (**exceptions only**)
-- **Cross-Functional Leaders Forum:** 1×/week, 45m (**exceptions only**)  
-  - **Lead:** Anita (Delivery)  
-  - **Execution Integrator:** Leonard (Project Leader)
-- **Async weekly update:** authored by **Leonard**, reviewed by **Chris**, includes: Done / Next / Risks / Decisions needed
-- **Monthly status update:** authored by **Anita**, derived from weekly updates, focused on milestones, trends, and executive-level narrative
-- **Milestone acceptance artifacts (Intersect):** owned by **Anita**, with evidence contributions from the relevant functional and stream owners
-
-
