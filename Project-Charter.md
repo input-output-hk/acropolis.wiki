@@ -288,3 +288,63 @@ Each functional lead submits 3 bullets:
 - **Leonard** integrates outcomes into execution (backlog/WIP/milestones); he does not approve functional decisions.
 - No “parking lot” discussions: if it needs work, it becomes a tracked action.
 - If it crosses a threshold, it becomes an escalation packet—no vague “FYIs.”
+
+# Acropolis RACI (Initial)
+
+## Roles (abbreviations)
+- **TL** = Acropolis Team Lead (**Chris**)
+- **PL** = Project Leader (**Leonard**)
+- **DEL** = Delivery (**Anita**)
+- **ARCH** = Architect (**Paul**)
+- **QA** = Quality Lead (**Martin**)
+- **SRE** = Reliability Lead / SRE (**Jon**)
+- **PM** = Product Manager (**Carlos**)
+- **COMM** = Comms (Community Communications) (**Rupert**)
+- **FM** = Formal Methods (**Ramsay**)
+
+**Legend:**  
+- **R** = Responsible (does the work)  
+- **A** = Accountable (owns the outcome/decision)  
+- **C** = Consulted (two-way input)  
+- **I** = Informed (kept in the loop)
+
+## RACI Matrix
+
+| Activity / Deliverable | TL (Chris) | PL (Leonard) | DEL (Anita) | ARCH (Paul) | QA (Martin) | SRE (Jon) | PM (Carlos) | COMM (Rupert) | FM (Ramsay) |
+|---|---|---|---|---|---|---|---|---|---|
+| Program vision, scope boundaries, and non-negotiables | **A/R** | C | C | C | C | C | C | I | C |
+| External commitments (dates/scope promises) and stakeholder alignment | **A/R** | C | C | C | I | I | C | C | I |
+| Roadmap and milestone definition (what/why) | **A** | R | C | C | C | C | **R** | I | C |
+| Milestone sequencing and delivery plan (how/when) | C | **A/R** | C | C | C | C | C | I | C |
+| Backlog ownership, kanban policy, WIP limits, and planning cadence | I | **A/R** | C | C | C | C | C | I | I |
+| Cross-stream architecture and interface contracts | C | C | I | **A/R** | C | C | C | I | C |
+| Technical standards (coding, APIs, module boundaries, integration patterns) | C | C | I | **A/R** | C | C | C | I | C |
+| Dependency register and cross-project dependency management | I | C | **A/R** | C | I | I | C | I | I |
+| Integration readiness with partner teams (handshake milestones) | I | C | **A/R** | C | C | C | C | I | C |
+| Intersect milestone delivery management (tracking, packaging, deadlines) | I | C | **A/R** | C | C | C | C | I | C |
+| Intersect milestone acceptance forms + evidence completeness | I | C | **A/R** | C | C | C | C | I | C |
+| Release readiness / Go-No-Go decision | **A** | C | C | C | **R** | **R** | C | I | **R** |
+| Test strategy, quality gates, and release qualification | I | C | I | C | **A/R** | C | C | I | C |
+| Reliability strategy: SLOs/SLIs, operability gates | I | C | I | C | C | **A/R** | C | I | C |
+| Performance testing plan and regression management | I | C | I | C | C | **A/R** | C | I | C |
+| Observability requirements (metrics/tracing/logging) | I | C | I | C | C | **A/R** | C | I | I |
+| Formal methods scope (what gets specified/verified and depth) | I | C | I | C | C | C | C | I | **A/R** |
+| Assurance gates for correctness-critical components | I | C | I | C | C | C | C | I | **A/R** |
+| Risk register (collection, ownership, trigger conditions) | **A** | **R** | C | C | C | C | C | I | C |
+| Weekly async status update (Done/Next/Risks/Decisions) | C | **A/R** | I | C | C | C | C | I | I |
+| Monthly status update (derived from weekly; trends + exec narrative) | C | C | **A/R** | I | C | C | C | I | I |
+| Executive briefings (upper management: progress, risks, asks) | **A** | C | **R** | C | C | C | C | I | I |
+| Community communications cadence and content | C | I | C | I | I | I | C | **A/R** | I |
+| Customer/pilot coordination and feedback loop | C | C | C | C | C | C | **A/R** | C | C |
+| Offsites, hackathons, and major team meeting planning | C | C | **A/R** | I | I | I | C | C | I |
+| Staffing plan and role allocation (capacity shaping) | **A/R** | C | I | C | C | C | C | I | I |
+| AI strategy and spec-driven AI development pilots (program-level) | **A/R** | C | I | C | C | C | C | I | C |
+
+---
+
+## Notes (to keep the model lightweight)
+- **Single “A” per row** is intentional to avoid ambiguity. Multiple **R** is acceptable when multiple functions execute.
+- If a decision crosses escalation thresholds (schedule > ~2 weeks, cross-stream interface change, external commitment, correctness/security/ops risk), it routes to the **Program Leadership Core**.
+
+
+
