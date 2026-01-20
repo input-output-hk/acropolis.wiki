@@ -3,6 +3,8 @@ Welcome to the Acropolis project! We're building a Cardano Node in Rust that is.
 * Friendly to Developers
 * Modular and Scalable
 
+[[Project Charter]] - [[One Page Summary]]
+
 [Acropolis Github Repo](https://github.com/input-output-hk/acropolis)
 
 [Github Project](https://github.com/orgs/input-output-hk/projects/194)
@@ -14,8 +16,6 @@ Welcome to the Acropolis project! We're building a Cardano Node in Rust that is.
 * [Organized Backlog](https://github.com/orgs/input-output-hk/projects/194/views/2)
 
 * [Sundae Labs Scooper Indexer Project](https://github.com/SundaeSwap-finance/acropolis-indexer-sample)
-
-[[Project Charter]] [[One Page Summary]]
 
 [Intersect Project Funding](Intersect)
 
