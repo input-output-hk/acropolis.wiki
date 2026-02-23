@@ -29,3 +29,59 @@ Checklist:
 - your CI/CD passes
 
 Smash like and subscribe! (ha ha. Just press MERGE now)
+
+## Diagram
+```
+┌──────────────────────────────────────────────────────────────────────────┐
+│              Squash/Rebase + Merge-Commit PR Workflow (≤ 5 commits)      │
+└──────────────────────────────────────────────────────────────────────────┘
+
+Developer machine (local)                          GitHub (origin) / CI / main
+──────────────────────────                         ───────────────────────────
+
+   feature branch (many commits)
+   o--o--o--o--o--o--o--o--o         1) curate history (≤ 5 commits)
+                 │                  ┌───────────────────────────────────────┐
+                 └───────────────▶  │  git rebase -i HEAD~N                 │
+                                    │   - squash/fixup to <= 5 commits      │
+                                    │   - edit messages to "tell the story" │
+                                    └───────────────────────────────────────┘
+                                            │
+                                            │ 2) push branch (may need force)
+                                            ▼
+                                 origin/my-cool-branch
+                                 o--o--o--o--o            (≤ 5 commits)
+                                            │
+                                            │ 3) update to main (must be up to date)
+                                            ▼
+                           rebase onto latest main locally:
+                           git checkout main && git pull origin main
+                           git checkout my-cool-branch && git rebase main
+                                            │
+                                            │ (resolve conflicts if any)
+                                            │
+                                            ▼
+                                 origin/my-cool-branch
+                                 M--M--M--M--M           (rebased onto main)
+                                            │
+                                            │ 4) CI/CD runs on "merged with main" result
+                                            ▼
+                                   ┌──────────────────┐
+                                   │   CI/CD checks   │
+                                   │   MUST PASS      │
+                                   └──────────────────┘
+                                            │
+                                            │ 5) Merge (Merge Commit mode)
+                                            ▼
+main  ──────────────────────────────o───────────────●
+                                                     \
+                                                      ●  Merge commit
+                                                       \
+                                                        o--o--o--o--o   (your ≤ 5 commits)
+
+Checklist before pressing MERGE:
+  [ ] branch has ≤ 5 commits (honor system)
+  [ ] commit messages tell a coherent story
+  [ ] branch is up to date with main (rebased on main; fast-forward possible)
+  [ ] CI/CD passes on the merged-with-main result
+```
