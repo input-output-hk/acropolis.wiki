@@ -17,7 +17,7 @@ Welcome to the Acropolis project! We're building a Cardano Node in Rust that is.
 
 * [Sundae Labs Scooper Indexer Project](https://github.com/SundaeSwap-finance/acropolis-indexer-sample)
 
-* [Merge Strategy / Work Flow]
+* [[Merge Strategy]] and Workflow
 
 [Intersect Project Funding](Intersect)
 
