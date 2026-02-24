@@ -2,7 +2,7 @@
 
 The team uses a "Squash/Rebase and Merge Commit" Strategy for Pull Requests.
 
-To summarize, you MUST first squash/rebase your local branch (to <= 5 commits) and push your local branch to origin (this may require force push), and your branch MUST be "up to date" with main before you press the Merge button. Merge commit mode will keep all of your commits (max 5) and being up to date will ensure a linear history.
+To summarize, you MUST first squash/rebase your local branch (to <= 5 commits) and push your local branch to origin (this may require force push and it is best to use `--force-with-lease`) and your branch MUST be "up to date" with main before you press the Merge button. Merge commit mode will keep all of your commits (max 5) and being up to date will ensure a linear history.
 
 CI/CD will thus run on the "merged with main" result; and MUST pass before merge.
 
@@ -10,7 +10,7 @@ This will result in fewer, cleaner commits per PR, linear history, and non-break
 
 ## Local Branches
 
-It's your choice to rebase/squash your local branch BEFORE or AFTER you get a PR approval, but in general it's easier if you rebase AFTER approval. On the command line, this looks like `git rebase -i HEAD~34` to rebase the last 34 commits interactively in an editor. Change the "pick" to "squash" for commits you want to smash into the previous pick. Edit your commit comments and finish. `git push --force origin my-cool-branch` and you're good. This is on the honor system.
+It's your choice to rebase/squash your local branch BEFORE or AFTER you get a PR approval, but in general it's easier if you rebase AFTER approval. On the command line, this looks like `git rebase -i HEAD~34` to rebase the last 34 commits interactively in an editor. Change the "pick" to "squash" for commits you want to smash into the previous pick. Edit your commit comments and finish. `git push --force-with-lease origin my-cool-branch` and you're good. This is on the honor system. It is best to use `--force-with-lease` otherwise (pure push --force) when multiple people are working on the same branch, one will force overwrite the others' work.
 
 ## Update to Main
 
